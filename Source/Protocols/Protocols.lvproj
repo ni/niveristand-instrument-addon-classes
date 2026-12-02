@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="20008000">
+<Project Type="Project" LVVersion="27002006">
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="IOScan.Faults" Type="Str"></Property>
 		<Property Name="IOScan.NetVarPeriod" Type="UInt">100</Property>
@@ -360,7 +360,7 @@
 				<Property Name="Destination[1].path" Type="Path">../Built/Windows</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="PackedLib_callersAdapt" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{908C6DE2-C63E-49B0-AD79-65058CAED23E}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{8A8CC50B-6C66-4630-B683-F8970B1CC4D8}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Protocols.lvlib</Property>
@@ -469,7 +469,7 @@
 				<Property Name="Destination[1].path" Type="Path">/Linux_x64</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{4A02CAC7-D2BA-48E4-B8F9-AEEE24084359}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{CB5061F4-5247-4BF8-BA3D-FED7A7BD33FD}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/Linux x64/Protocols.lvlib</Property>
@@ -486,6 +486,7 @@
 				<Property Name="TgtF_productName" Type="Str">Protocols</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{FFFFB088-DC77-43DB-9D58-C297BDD8F252}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">Protocols.lvlibp</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 		</Item>
 	</Item>

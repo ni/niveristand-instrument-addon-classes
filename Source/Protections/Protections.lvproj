@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="20008000">
+<Project Type="Project" LVVersion="27002006">
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="IOScan.Faults" Type="Str"></Property>
 		<Property Name="IOScan.NetVarPeriod" Type="UInt">100</Property>
@@ -330,7 +330,7 @@
 				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
 				<Property Name="Destination[1].path" Type="Path">../Built/Windows</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{01957C4F-A3A2-47D1-98B5-DE9B75C634ED}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{C073EDC9-0D8D-4304-A795-03208C7D2B1A}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/Protections.lvlib</Property>
@@ -349,6 +349,7 @@
 				<Property Name="TgtF_productName" Type="Str">Protections</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{0F618491-5DF7-421A-BA8E-B5D33B2D5688}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">Protections.lvlibp</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 		</Item>
 	</Item>
@@ -431,7 +432,7 @@
 				<Property Name="Destination[1].path" Type="Path">/Linux_x64</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{E18710BD-EAE3-4DDA-B73D-C4280F1C4115}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{781440F2-F007-4409-AA45-8694429EB339}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/Linux x64/Protections.lvlib</Property>
@@ -448,6 +449,7 @@
 				<Property Name="TgtF_productName" Type="Str">Protections</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{5F71FD09-952A-48E5-80C6-A27B722A3258}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">Protections.lvlibp</Property>
+				<Property Name="TgtF_versionIndependent" Type="Bool">true</Property>
 			</Item>
 		</Item>
 	</Item>
